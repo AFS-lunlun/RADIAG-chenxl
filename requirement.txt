@@ -1,0 +1,33 @@
+**包列表内容：**
+```text
+# 核心生物信息学包 (Bioconductor)
+limma
+edgeR
+sva
+preprocessCore
+GEOquery
+CellChat
+Seurat
+monocle
+nichenetr
+# 机器学习与统计
+glmnet
+randomForest
+xgboost
+gbm
+e1071
+caret
+pROC
+SHAPforxgboost
+fastshap
+# 数据处理与绘图
+tidyverse
+dplyr
+ggplot2
+patchwork
+ComplexHeatmap
+circlize
+reshape2
+ggsci
+viridis
+igraph
